@@ -1,34 +1,23 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import ProfileCard from "./components/ProfileCard"
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
+    <div style={{ maxWidth: '600px', margin: '0 auto', padding: '16px' }}>
+      <h1>My Team Portfolio</h1>
+
+      <ProfileCard
+        name="Rachanon Sanprasit"
+        role="Student @ CEDT"
+        bio="Passionate about creating backend systems and exploring new technologies."
+      />
+
+      <ProfileCard
+        name="Jane Doe"
+        role="Frontend Developer"
+        bio="Loves crafting beautiful and user-friendly web interfaces."
+      />
+
+    </div>
   )
 }
 
